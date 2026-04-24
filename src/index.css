@@ -1,0 +1,137 @@
+ /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL SCREEN FIX */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #f4f6f9;
+  overflow-x: hidden;
+}
+
+/* CARDS */
+.card {
+  border-radius: 15px !important;
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TABLE */
+.table {
+  margin: 0;
+}
+
+.table thead {
+  background: #1e293b;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+/* BUTTON */
+.btn-success {
+  background: #16a34a;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #15803d;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #1e293b;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  height: 60px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* SUMMARY CARDS COLORS */
+.card-total {
+  background: linear-gradient(45deg,#ff7e5f,#feb47b);
+  color: white;
+}
+
+.card-today {
+  background: linear-gradient(45deg,#36d1dc,#5b86e5);
+  color: white;
+}
+
+.card-category {
+  background: linear-gradient(45deg,#11998e,#38ef7d);
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .sidebar {
+    left: -220px;
+  }
+
+}
+
+/* neww 
+
+/* 🌙 DARK MODE */
+.dark {
+  background: #0f172a;
+  color: white;
+}
+
+.dark .card {
+  background: #1e293b;
+  color: white;
+}
+
+.dark .table {
+  color: white;
+}
+
+.dark .table thead {
+  background: #334155;
+}
+
+.dark .table tbody tr:hover {
+  background: #1e293b;
+}
+
+.dark .navbar-custom {
+  background: #1e293b;
+  color: white;
+}
+
+.dark button {
+  color: white;
+}
